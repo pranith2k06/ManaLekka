@@ -5,7 +5,7 @@ Digital ledger (Khatabook-style) for Indian shops and individuals to track money
 - **Balance formula:** `Balance = gave - got`
   - Positive (`Dr`): the other person will give you money.
   - Negative (`Cr`): you must pay them.
-- **Stack:** Single `index.html` (HTML, CSS, plain JS), `config.js`, `icon.png`, `netlify.toml`, and `setup.sql`. **Zero build step.**
+- **Stack:** Single `index.html` (HTML, CSS, plain JS), `config.js`, `logo.jpg`, `logo.jpg`, `netlify.toml`, and `setup.sql`. **Zero build step.**
 
 ---
 
@@ -35,7 +35,7 @@ When `config.js` has empty `url` and `key`, accounts and data stay in that brows
 
 ## 3. Deploy to Netlify (Zero Build Step)
 ### Option A: Drag & Drop
-1. Go to [app.netlify.com/drop](https://app.netlify.com/drop) and drag this folder (`index.html`, `config.js`, `icon.png`, `netlify.toml`) onto the page.
+1. Go to [app.netlify.com/drop](https://app.netlify.com/drop) and drag this folder (`index.html`, `config.js`, `logo.jpg`, `logo.jpg`, `netlify.toml`) onto the page.
 2. Claim the site with a free Netlify account.
 
 ### Option B: Private GitHub Repository
@@ -69,6 +69,7 @@ Open your Netlify URL on your phone → browser menu → **Add to Home screen**.
 | `index.html` | Complete ManaLekka app (UI, auth, live sync, reminders, PDF with embedded TTF fonts) |
 | `config.js` | Supabase Project URL and publishable (`anon`) key |
 | `setup.sql` | Single unified, idempotent Supabase schema + RLS + Realtime + `ledger-reports` bucket |
-| `icon.png` | Brand logo and favicon |
+| `logo.jpg` | Browser tab favicon |
+| `logo.jpg` | Brand logo used throughout the app and PDF statements |
 | `netlify.toml` | Zero-build publish config and security/cache headers |
 | `README.md` | Setup, deployment, and security notes |

@@ -20,6 +20,11 @@
     Cache-Control = "no-cache, max-age=0, must-revalidate"
 
 [[headers]]
-  for = "/icon.png"
+  for = "/logo.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/logo.jpg"
   [headers.values]
     Cache-Control = "public, max-age=604800"
