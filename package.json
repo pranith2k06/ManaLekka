@@ -1,0 +1,24 @@
+{
+  "name": "manalekka",
+  "version": "1.0.0",
+  "description": "Digital ledger (Khatabook-style) for Indian shops and individuals to track money given (**You gave** — red, debit) and received (**You got** — green, credit).",
+  "main": "config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pranith2k06/ManaLekka.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pranith2k06/ManaLekka/issues"
+  },
+  "homepage": "https://github.com/pranith2k06/ManaLekka#readme",
+  "dependencies": {
+    "nodemailer": "^11.4.1"
+  }
+}
